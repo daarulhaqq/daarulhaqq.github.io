@@ -1,2 +1,1 @@
-# daarulhaqq.github.io
-Official website and school management portal of DAARUL HAQQ INSTITUTE OF ARABIC &amp; ENGLISH.
+git clone https://github.com/daarulhaqq/daarulhaqqinstitute-lovable-app.git school-source
